@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Buildozer / Android
+.buildozer/
+bin/
+python-for-android/
+*.apk
+*.aab
+
+# Keystores and signing (NEVER commit)
+*.keystore
+*.jks
+*.p12
+*.pem
+keystore.properties
+secrets/
+
+# Kivy
+*.kivy_settings
+.kivy/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# App data
+.fitindex_history.json
+fitindex_result.csv
+fitindex_history.csv
